@@ -1,16 +1,38 @@
-# Human Resources Department Project
+# HR Analytics and Employee Attrition Prediction
 
 ## 📌 Overview
 
-This project focuses on analyzing employee data to gain insights into various human resources metrics. The goal is to understand factors affecting employee performance, satisfaction, and retention.
+This project focuses on analyzing employee data to understand workforce trends, employee satisfaction, and the factors associated with employee attrition.
+
+Using the Human Resources dataset, the project explores different aspects of employee behavior, including job satisfaction, salary, work-life balance, job roles, and working experience.
+
+The project also applies Machine Learning and Deep Learning techniques to predict employee attrition and understand the factors that may influence an employee's decision to leave an organization.
+
+## 🎯 Project Objectives
+
+* Analyze employee demographics and workforce characteristics.
+* Understand employee satisfaction and performance-related factors.
+* Explore relationships between job roles, salaries, and employee attrition.
+* Identify patterns associated with employee turnover.
+* Perform data cleaning and preprocessing.
+* Build classification models to predict employee attrition.
+* Compare Machine Learning and Deep Learning model performance.
+* Generate insights that can support better HR decision-making.
 
 ## 📂 Project Structure
 
 ```
-├── Human_Resources_project_png/      # Visualizations generated during analysis
-├── Human_Resources.csv               # Dataset containing employee information
-├── Human_Resources_Department_Project.ipynb  # Jupyter Notebook with analysis and findings
-├── README.md                         # Project documentation
+HR-Analytics-and-Performance-Prediction-Project/
+│
+├── Human_Resources_Png/                       # Images of Problem statement
+│
+├── Human_Resources_Project_Png/               # Visualizations generated during analysis
+│
+├── Human_Resources.csv                        # Dataset containing employee information
+│
+├── human_resources_department_project.ipynb   # Jupyter Notebook with analysis and findings
+│
+└── README.md                                  # Project documentation
 ```
 
 ## 📊 Dataset
@@ -90,9 +112,27 @@ Here are some visualizations from the project:
 - **Matplotlib & Seaborn**
 - **Scikit-learn**
 - **Jupyter Notebook**
+- **Keras**
+- **TensorFlow**
+- **Jupiter Notebook**
+
+## 💡 Key Learnings
+
+- Through this project, I gained practical experience in:
+- Working with real-world HR datasets.
+- Data cleaning and preprocessing.
+- Exploratory Data Analysis and data visualization.
+- Understanding employee attrition patterns.
+- Feature encoding and scaling.
+- Building classification models using Scikit-learn.
+- Developing neural networks using TensorFlow and Keras.
+- Evaluating and comparing Machine Learning and Deep Learning models.
+- Interpreting classification reports and confusion matrices.
 
 ## 📌 Future Improvements
 
 - **Advanced Predictive Models**: Implement more complex models to improve prediction accuracy.
 - **Employee Retention Analysis**: Extend the analysis to understand factors influencing employee retention.
 - **Interactive Dashboards**: Develop dashboards to allow dynamic exploration of HR metrics.
+
+**⭐ If you find this project useful, feel free to explore the repository and share your feedback.**
