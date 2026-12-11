@@ -1,6 +1,6 @@
 # HR Analytics and Employee Attrition Prediction
 
-## 📌 Overview
+## 📌 Project Overview
 
 This project focuses on analyzing employee data to understand workforce trends, employee satisfaction, and the factors associated with employee attrition.
 
@@ -8,16 +8,52 @@ Using the Human Resources dataset, the project explores different aspects of emp
 
 The project also applies Machine Learning and Deep Learning techniques to predict employee attrition and understand the factors that may influence an employee's decision to leave an organization.
 
-## 🎯 Project Objectives
+## 🎯 Business Problem and Objectives
 
-* Analyze employee demographics and workforce characteristics.
-* Understand employee satisfaction and performance-related factors.
-* Explore relationships between job roles, salaries, and employee attrition.
-* Identify patterns associated with employee turnover.
-* Perform data cleaning and preprocessing.
-* Build classification models to predict employee attrition.
-* Compare Machine Learning and Deep Learning model performance.
-* Generate insights that can support better HR decision-making.
+### Business Problem
+
+Employee attrition is a significant challenge for organizations because losing experienced employees can increase recruitment and training costs, disrupt team productivity, and affect overall workforce stability.
+
+HR departments need to understand why employees leave, identify workforce groups with higher attrition rates, and develop effective employee retention strategies.
+
+However, making these decisions without analyzing employee data can make it difficult to identify attrition patterns and prioritize areas that require attention.
+
+This project uses HR analytics and machine learning to investigate employee attrition patterns and explore how predictive modeling can support HR decision-making.
+
+### Why Employee Attrition Matters?
+
+Employee attrition can affect organizations in several ways:
+
+- Increased recruitment and employee replacement costs.
+- Additional time and resources required for training new employees.
+- Loss of organizational knowledge and experienced employees.
+- Potential disruption to team performance and productivity.
+- Challenges in workforce planning and employee retention.
+
+### Project Objectives
+
+The main objectives of this project are to:
+
+1. Analyze employee demographics, job roles, compensation, satisfaction, and other workforce characteristics.
+2. Calculate overall employee attrition rates and compare attrition across different departments and employee groups.
+3. Investigate employee characteristics associated with attrition using exploratory and statistical analysis.
+4. Identify workforce segments that may require additional attention from HR teams.
+5. Develop and evaluate machine learning classification models to predict employee attrition.
+6. Interpret model predictions and identify important features associated with attrition.
+7. Provide data-driven recommendations to support employee retention strategies and workforce planning.
+
+### Business Value
+
+The findings from this project can help HR teams:
+
+- Understand employee attrition patterns and workforce trends.
+- Identify departments and employee groups with relatively higher attrition rates.
+- Investigate workplace factors associated with employee departures.
+- Prioritize employee engagement and retention initiatives.
+- Use predictive model outputs as decision-support information for further HR investigation.
+- Support more informed workforce planning and HR strategies.
+
+The predictive model is intended to support HR decision-making rather than replace human judgment or make automated employment decisions.
 
 ## 📂 Project Structure
 
